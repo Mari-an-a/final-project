@@ -1,8 +1,8 @@
 # Final Project Reflection
 
-**Name:** ___________________________
-**Project title:** ___________________________
-**GitHub repo URL:** ___________________________
+**Name:** _____Mariana Perez________
+**Project title:** ________Gingerbread House _________
+**GitHub repo URL:** _____________
 **Skills combined:** ___________________________ + ___________________________
 
 ---
